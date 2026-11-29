@@ -4,7 +4,7 @@
   "main": "src/futhark.js",
   "types": "src/futhark.d.ts",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Erik Schierboom"
   },
@@ -21,5 +21,9 @@
   },
   "peerDependencies": {
     "typescript": "^5.8.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exercism/highlightjs-futhark.git"
   }
 }
